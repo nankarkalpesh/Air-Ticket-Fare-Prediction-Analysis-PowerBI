@@ -1,5 +1,3 @@
-# Air-Ticket-Fare-Prediction-Analysis-PowerBI
-Power BI dashboard analyzing India domestic air ticket fares (Mar–Jun 2019) with 30-day forecast
 # ✈️ Air-Ticket-Fare-Prediction-Analysis-PowerBI
 
 Power BI dashboard built on India domestic flight data (Mar–Jun 2019) to analyze fare trends, airline performance, route pricing, and forecast ticket prices for the next 30 days.
@@ -8,7 +6,7 @@ Power BI dashboard built on India domestic flight data (Mar–Jun 2019) to analy
 
 ## 📌 Project Overview
 
-This project contains a Power BI report (`Air_Ticket_Fare_Prediction_Analysis.pbix`) analyzing **10,683 flights** across **12 airlines** on **India domestic routes** from **March to June 2019**.
+This project contains a Power BI report (`Flights_Fare_Analysis.pbix`) analyzing **10,683 flights** across **12 airlines** on **India domestic routes** from **March to June 2019**.
 
 The dashboard is split into **2 report pages**:
 - **Page 1 → Air Ticket Fare Prediction** — Full analysis & KPIs
@@ -19,10 +17,10 @@ The dashboard is split into **2 report pages**:
 ## 🖼️ Dashboard Screenshots
 
 ### 📊 Page 1 — Air Ticket Fare Prediction (Analysis)
-![Page 1 - Analysis](Air Ticket Fare prediction .png)
+![Page 1 - Analysis](Air%20Ticket%20Fare%20Prediction%20.png)
 
 ### 📈 Page 2 — Next 30 Days Forecast
-![Page 2 - Forecast](Next 30 Days Forecast .png)
+![Page 2 - Forecast](Next%2030%20Days%20Forecast%20.png)
 
 ---
 
@@ -51,7 +49,7 @@ The dashboard is split into **2 report pages**:
 - **Avg Fare by Route** — Top routes: Bangalore–New Delhi (₹12K), Delhi–Cochin (₹11K)
 - **Avg Fare by Total Stops** — 0 stops (₹4,523) → 1 stop (₹10,315) → 2 stops (₹16,346) → 3 stops (₹17,293)
 - **Market Share by Airline** — Donut chart (Jet Airways 36%, IndiGo 19%, Air India 16%)
-- **Airline Flight Count Table** — Jet Airways (3,855), IndiGo (2,053), Air India (1,752)...
+- **Airline Flight Count Table** — Jet Airways (3,855), IndiGo (2,053), Air India (1,752)
 - **Route Detail Table** — Source, Destination, Avg/Max/Min Ticket Price, Total Flights
 - **Slicers** — Source, Destination, Airline filters
 
@@ -108,15 +106,10 @@ The dashboard is split into **2 report pages**:
 ```
 Air-Ticket-Fare-Prediction-Analysis-PowerBI/
 │
-├── Air_Ticket_Fare_Prediction_Analysis.pbix   ← Power BI report
-│
-├── Dataset/
-│   └── air_ticket_data.xlsx                   ← Raw Excel dataset
-│
-├── Screenshots/
-│   ├── page1_analysis.png                     ← Page 1 screenshot
-│   └── page2_forecast.png                     ← Page 2 screenshot
-│
+├── Flights_Fare_Analysis.pbix             ← Power BI report
+├── flight_price.xlsx                      ← Raw Excel dataset
+├── Air Ticket Fare Prediction .png        ← Page 1 screenshot
+├── Next 30 Days Forecast .png             ← Page 2 screenshot
 └── README.md
 ```
 
@@ -156,10 +149,10 @@ CALCULATE([Avg Fare], 'Data'[Class] = "Economy")
 
 ## 📌 Business Insights Found
 
-- ✈️ **Jet Airways** is the most expensive airline (avg ₹11,717) but also the market leader with **36% market share**
+- ✈️ **Jet Airways** is the most expensive airline (avg ₹11,717) but also market leader with **36% market share**
 - 💸 **Business class** costs **7x more** than Economy (₹58,359 vs ₹8,150)
 - 🛑 **More stops = higher fare** — 3-stop flights cost nearly 4x more than non-stop
-- 📅 **March fares** are highest (₹10.7K) — likely due to holiday/peak season demand
+- 📅 **March fares** are highest (₹10.7K) — likely peak season demand
 - 🔮 **Forecast shows** fares stabilising around ₹8.7K heading into July 2019
 - 🗺️ **Bangalore–New Delhi** is the most expensive domestic route (avg ₹12K)
 
@@ -167,9 +160,9 @@ CALCULATE([Avg Fare], 'Data'[Class] = "Economy")
 
 ## 🚀 How to Use
 
-1. Download and open `Air_Ticket_Fare_Prediction_Analysis.pbix` in **Power BI Desktop**
+1. Download and open `Flights_Fare_Analysis.pbix` in **Power BI Desktop**
    - Free download: https://powerbi.microsoft.com/desktop
-2. If data doesn't load, go to `Home → Transform Data → Data Source Settings` and point it to `Dataset/air_ticket_data.xlsx`
+2. If data doesn't load, go to `Home → Transform Data → Data Source Settings` and point it to `flight_price.xlsx`
 3. Click `Home → Refresh` to reload data
 4. Use the **Source / Destination / Airline slicers** on Page 1 to filter
 5. Use the **date range slider** on Page 2 to explore the forecast window
