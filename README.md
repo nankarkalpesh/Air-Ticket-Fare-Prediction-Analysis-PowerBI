@@ -19,10 +19,10 @@ The dashboard is split into **2 report pages**:
 ## 🖼️ Dashboard Screenshots
 
 ### 📊 Page 1 — Air Ticket Fare Prediction (Analysis)
-![Page 1 - Analysis](Screenshots/page1_analysis.png)
+![Page 1 - Analysis](Air Ticket Fare prediction .png)
 
 ### 📈 Page 2 — Next 30 Days Forecast
-![Page 2 - Forecast](Screenshots/page2_forecast.png)
+![Page 2 - Forecast](Next 30 Days Forecast .png)
 
 ---
 
